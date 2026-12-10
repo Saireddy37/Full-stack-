@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>registration form</title>
+</head>
+<body>
+<h2>user registration form</h2>
+<form>
+<fieldset>
+<legend>personal details</legend>
+<table cellpadding="8">
+<tr>
+<td><label for="name">name:</label></td>
+<td><input type="text" id="name" name="name" required aria-required="true"></td>
+</tr>
+<tr>
+<td><label for="email">email:</label></td>
+<td><input type="email" id="email" name="email" required aria-required="true"></td>
+</tr>
+<tr>
+<td><label for="password">password:</label></td>
+<td><input type="password" id="password" name="password" minlength="6" required aria-required="true"></td>
+</tr>
+<tr>
+<td><label for="confirm">confirm password:</label></td>
+<td><input type="password" id="confirm" name="confirm" required aria-required="true"></td>
+</tr>
+<tr>
+<td><label for="dob">date of birth:</label></td>
+<td><input type="date" id="dob" name="dob" required></td>
+</tr>
+<tr>
+<td>gender:</td>
+<td>
+<input type="radio" name="gender" value="male" id="male">
+<label for="male">male</label>
+<input type="radio" name="gender" value="female" id="female">
+<label for="female">female</label>
+</td>
+</tr>
+</table>
+</fieldset>
+<fieldset>
+<legend>other details</legend>
+<table cellpadding="8">
+<tr>
+<td>skills:</td>
+<td>
+<input type="checkbox" id="html" name="skills" value="html">
+<label for="html">html</label>
+<input type="checkbox" id="java" name="skills" value="java">
+<label for="java">java</label>
+<input type="checkbox" id="python" name="skills" value="python">
+<label for="python">python</label>
+</td>
+</tr>
+<tr>
+<td><label for="country">country:</label></td>
+<td>
+<select id="country" name="country" required>
+<option value="">select country</option>
+<option>india</option>
+<option>usa</option>
+<option>uk</option>
+</select>
+</td>
+</tr>
+<tr>
+<td><label for="photo">profile photo:</label></td>
+<td><input type="file" id="photo" name="photo"></td>
+</tr>
+</table>
+</fieldset>
+<br>
+<input type="submit" value="register">
+<input type="reset" value="reset">
+</form>
+</body>
+</html>
